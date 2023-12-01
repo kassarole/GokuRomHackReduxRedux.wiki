@@ -3,7 +3,7 @@ change current
 
 hail = hail + snow \
 Snowscape sets hail \
-Burn is 1/8 \ 
+Burn is 1/8 \
 Payback doubled on switch \
 explosion halves defense \
 steel has resistances back \
